@@ -6,6 +6,7 @@ CTL/ATL/TSB), written down with the reason and the incident behind each one, plu
 - `RULES.md`: the rules, in nine sections.
 - `rules/`: pure-Python reference implementations (standard library only, no I/O, no personal constants).
   `tss.py`, `pmc.py`, `readiness.py`, `quality.py`, `checks.py`.
+- `docs/trainerroad-custom-workouts.txt`: plain-language steps for getting a Claude-written workout into TrainerRoad (untested end to end; read the file's notes).
 - `templates/CLAUDE.md`: a conventions file you can drop into your own Claude Code project.
 - `tests/test_rules.py`: run with `python3 -m unittest discover -s tests`.
 

@@ -1,0 +1,118 @@
+HOW TO ADD A CUSTOM WORKOUT TO TRAINERROAD, USING CLAUDE
+(for someone who is new to Claude and not technical)
+
+Last checked: 2026-12-07, against TrainerRoad's own help pages (linked below).
+I have NOT imported a file myself end to end. Do one test import first
+(see "Test first").
+
+This is not coaching or medical advice. Claude can write a workout that is too
+hard, too easy or simply wrong. You decide what is right for your body.
+
+----------------------------------------------------------------------------
+WHAT YOU NEED
+----------------------------------------------------------------------------
+- A Mac or Windows computer. TrainerRoad's Workout Creator is a desktop
+  program. According to TrainerRoad's help page it is NOT a website and does
+  not work on phones or tablets. After you publish a custom workout from the
+  desktop program, TrainerRoad says it is ready to use on its other
+  platforms, including iOS and Android.
+- TrainerRoad's Workout Creator, installed. Download it from:
+  https://support.trainerroad.com/hc/en-us/articles/115003204386-Workout-Creator
+  That page says Windows also needs Adobe AIR. The page may be out of date; I
+  have not checked that the program runs on current Mac or Windows versions.
+  I do not know whether it needs a paid TrainerRoad plan. Check TrainerRoad.
+- Claude (the website or the app). Any chat is fine.
+
+----------------------------------------------------------------------------
+STEP 1: Get TrainerRoad's example file
+----------------------------------------------------------------------------
+Open this TrainerRoad help page:
+  https://support.trainerroad.com/hc/en-us/articles/201944204-Creating-a-Workout-from-an-ERG-or-MRC-File
+Copy the example MRC file (the block of text starting with [COURSE HEADER]).
+You will paste it into Claude in the next step. TrainerRoad's page says to copy
+its header exactly as it is.
+
+----------------------------------------------------------------------------
+STEP 2: Describe your workout to Claude in plain words
+----------------------------------------------------------------------------
+In Claude, paste the example from Step 1, then type something like this
+(change the workout to what you want):
+
+  "Above is TrainerRoad's example of an MRC workout file. I want a 60-minute
+  indoor workout: 10 minutes easy warm-up, then 3 intervals of 8 minutes hard
+  with 4 minutes easy between, then a 10-minute cool-down. Write it as an MRC
+  file in exactly the same format as the example, including the header.
+  Separate the minutes and the percent with a real TAB character, not
+  spaces. Every time the intensity changes, give two rows at the same time:
+  first the intensity the last part ended at, then the intensity the new part
+  starts at, so the changes are steps, not slopes. Give me the file as one
+  plain text block I can copy."
+
+----------------------------------------------------------------------------
+STEP 3: Check the plan before you save anything
+----------------------------------------------------------------------------
+Ask Claude:
+  "List this workout in plain words, minute by minute, with the percent of FTP
+  for each part."
+Read it. Percent of FTP means percent of YOUR threshold power, so 100% is as
+hard as you can hold for about an hour. Ask yourself whether each part is
+something you can do. If not, tell Claude in plain words what to change
+("make the hard parts a bit easier", "make the warm-up 15 minutes") and ask
+for the file again.
+
+----------------------------------------------------------------------------
+STEP 4: Save it as a file ending in .mrc
+----------------------------------------------------------------------------
+Mac:
+  1. Open TextEdit. In the menu choose Format > Make Plain Text.
+  2. Paste the text Claude gave you.
+  3. Choose File > Save. Name it something like 3x8-intervals.mrc
+     If it asks, choose to use ".mrc" (not ".txt").
+Windows:
+  1. Open Notepad and paste the text.
+  2. Choose File > Save As. Set "Save as type" to "All files".
+  3. Name it something like 3x8-intervals.mrc
+  4. To be sure the name really ends in .mrc and not .mrc.txt, open File
+     Explorer, choose View > Show > File name extensions, and check.
+The ending must be all lowercase (.mrc), or TrainerRoad will not recognize it.
+
+----------------------------------------------------------------------------
+STEP 5: Put it into TrainerRoad
+----------------------------------------------------------------------------
+1. Open the Workout Creator.
+2. Drag your .mrc file onto the workout list.
+3. When it asks, type a name for the workout.
+4. Look at the workout shape on screen. Does it match what you asked for in
+   Step 3?
+5. Publish it (follow TrainerRoad's Workout Creator page for the exact
+   button; I have not confirmed it). Then open TrainerRoad on your usual
+   device and find the workout in your custom workouts.
+
+----------------------------------------------------------------------------
+TEST FIRST
+----------------------------------------------------------------------------
+Before you rely on this, do a short test: ask Claude for a 20-minute workout,
+save it, and import it. If it works, you are set.
+
+One thing I could not check: when text is copied out of a web page or a chat,
+the tab characters TrainerRoad needs between the two columns can turn into
+spaces. TrainerRoad's page says the columns must be separated by a tab. If the
+import fails or the workout looks wrong, tell Claude:
+  "The minutes and percent columns must be separated by a tab character.
+  Please write the file again."
+If that still fails, paste the exact error message (or describe what you see)
+into Claude and ask what is wrong. Or build the workout by hand in the Workout
+Creator, which is TrainerRoad's own tool for that.
+
+----------------------------------------------------------------------------
+IF SOMETHING GOES WRONG
+----------------------------------------------------------------------------
+- File will not import: check it ends in lowercase .mrc and is plain text.
+- Shape looks wrong (slopes where you wanted steps): ask Claude to give two
+  rows at the same time for every intensity change, as in Step 2.
+- Numbers look too hard: lower the percentages. You do not have to use what
+  Claude suggests.
+
+Not covered: TrainerRoad's ERG format (absolute watts instead of percent). The
+help page above describes it. Percent files (MRC) follow your FTP, so they are
+the simpler choice.
